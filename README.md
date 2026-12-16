@@ -7,7 +7,7 @@ Every tool runs on the Apify platform: you send a JSON input, you get rows of JS
 ## Quick start
 
 ```bash
-git clone <this repository>
+git clone https://github.com/PVergati/apify-actors-examples.git
 cd apify-actors-examples/bulk-url-status-checker
 pip install "apify-client>=3"
 export APIFY_TOKEN=<your Apify API token>
