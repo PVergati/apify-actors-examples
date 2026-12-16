@@ -1,0 +1,71 @@
+{
+  "name": "Remote Jobs API (Apify)",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "9f02de85-494b-5303-a9e6-7e985f4bfc0a",
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/pierpaolo_v80~remote-jobs-direct/run-sync-get-dataset-items",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "maxTotalChargeUsd",
+              "value": "0.05"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"titleKeywords\": [\n    \"engineer\"\n  ],\n  \"maxItems\": 10,\n  \"maxItemsPerCompany\": 2\n}",
+        "options": {
+          "timeout": 300000
+        }
+      },
+      "id": "e10f3ad5-7d59-5d43-bcf2-b3aefbd5ff98",
+      "name": "Run Remote Jobs API",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [
+        240,
+        0
+      ],
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "REPLACE_WITH_YOUR_CREDENTIAL_ID",
+          "name": "Apify API token"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "Run Remote Jobs API",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "pinData": {},
+  "settings": {
+    "executionOrder": "v1"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "apify-actors-examples",
+  "private": true,
+  "description": "Examples for calling Apify Actors from JavaScript",
+  "license": "MIT",
+  "dependencies": {
+    "apify-client": "^3.0.0"
+  }
+}

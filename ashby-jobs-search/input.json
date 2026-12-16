@@ -1,0 +1,7 @@
+{
+  "companies": [
+    "OpenAI",
+    "Ramp"
+  ],
+  "maxItemsPerCompany": 5
+}

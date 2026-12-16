@@ -1,0 +1,7 @@
+{
+  "startUrls": [
+    "https://quotes.toscrape.com/"
+  ],
+  "maxPages": 3,
+  "report": "all"
+}

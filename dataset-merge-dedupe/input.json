@@ -1,0 +1,38 @@
+{
+  "rows": [
+    {
+      "url": "https://www.example.com/products/trail-shoe?utm_source=newsletter",
+      "name": "Trail Shoe",
+      "price": 89.9
+    },
+    {
+      "url": "https://example.com/products/trail-shoe/",
+      "name": "Trail Shoe",
+      "price": 89.9,
+      "stock": 12
+    },
+    {
+      "url": "https://example.com/products/road-shoe",
+      "name": "Road Shoe",
+      "price": 120
+    },
+    {
+      "url": "HTTPS://EXAMPLE.COM/products/road-shoe#reviews",
+      "name": "Road Shoe",
+      "price": 115
+    },
+    {
+      "url": "https://example.com/products/rain-jacket?color=blue&size=m",
+      "name": "Rain Jacket",
+      "price": 64.5
+    },
+    {
+      "url": "https://example.com/products/rain-jacket?size=m&color=blue&gclid=abc123",
+      "name": "Rain Jacket",
+      "price": 64.5
+    }
+  ],
+  "dedupeFields": [
+    "url"
+  ]
+}

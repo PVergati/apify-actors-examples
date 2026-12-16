@@ -1,0 +1,71 @@
+{
+  "name": "SmartRecruiters Jobs Scraper (Apify)",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "e59b8aa9-f0ca-5076-9f8d-7ba19d2acc52",
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/pierpaolo_v80~smartrecruiters-jobs-search/run-sync-get-dataset-items",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "maxTotalChargeUsd",
+              "value": "0.05"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"companies\": [\n    \"Canva\",\n    \"Swissquote\"\n  ],\n  \"maxItemsPerCompany\": 5\n}",
+        "options": {
+          "timeout": 300000
+        }
+      },
+      "id": "f504e5ee-a282-5f70-ad92-204aedb9287a",
+      "name": "Run SmartRecruiters Jobs Scraper",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [
+        240,
+        0
+      ],
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "REPLACE_WITH_YOUR_CREDENTIAL_ID",
+          "name": "Apify API token"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "Run SmartRecruiters Jobs Scraper",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "pinData": {},
+  "settings": {
+    "executionOrder": "v1"
+  }
+}

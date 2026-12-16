@@ -1,0 +1,71 @@
+{
+  "name": "EU Public Tenders (TED) (Apify)",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "50e03f9c-86b5-5382-b184-0fcd630aa879",
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/pierpaolo_v80~eu-tenders-ted-search/run-sync-get-dataset-items",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "maxTotalChargeUsd",
+              "value": "0.05"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"cpvCodes\": [\n    \"45000000\"\n  ],\n  \"countries\": [\n    \"IT\"\n  ],\n  \"publishedWithinDays\": 14,\n  \"maxItems\": 10\n}",
+        "options": {
+          "timeout": 300000
+        }
+      },
+      "id": "2c815c32-f023-5ccc-b17b-48dc04271175",
+      "name": "Run EU Public Tenders (TED)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [
+        240,
+        0
+      ],
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "REPLACE_WITH_YOUR_CREDENTIAL_ID",
+          "name": "Apify API token"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "Run EU Public Tenders (TED)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "pinData": {},
+  "settings": {
+    "executionOrder": "v1"
+  }
+}

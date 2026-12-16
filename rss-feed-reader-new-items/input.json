@@ -1,0 +1,7 @@
+{
+  "feeds": [
+    "https://blog.apify.com/rss/",
+    "https://github.com/apify/crawlee/releases.atom"
+  ],
+  "maxItemsPerFeed": 3
+}

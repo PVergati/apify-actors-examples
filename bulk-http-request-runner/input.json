@@ -1,0 +1,6 @@
+{
+  "urls": [
+    "https://api.apify.com/v2/store?limit=2",
+    "https://registry.npmjs.org/apify/latest"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "queries": [
+    "retrieval augmented generation"
+  ],
+  "maxResultsPerQuery": 5,
+  "sortBy": "citations",
+  "yearFrom": 2020
+}
