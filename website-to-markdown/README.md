@@ -2,7 +2,7 @@
 
 RAG pipelines and chatbots need the text of a website without menus, footers and cookie banners. Give a website or a documentation section and get clean Markdown for every page, with headings, lists, tables, code blocks and links kept.
 
-**Store page:** [https://apify.com/pierpaolo_v80/website-to-markdown](https://apify.com/pierpaolo_v80/website-to-markdown) · **Price:** $2 per 1,000 pages, no start fee
+**Store page:** [https://apify.com/pierpaolo_v80/website-to-markdown](https://apify.com/pierpaolo_v80/website-to-markdown) · **Price:** $1.80 per 1,000 pages until 31 Mar 2027, no start fee
 
 ## The input you need
 
@@ -125,7 +125,7 @@ The first 3 rows of a real run, with long values shortened. Input of that run:
 
 Pay per event, no start fee. Prices from the Store page:
 
-- **Page saved**: $2 per 1,000 ($0.002 each). One page saved as Markdown; pages that could not be read, duplicates and the extra rows of a page split into chunks are free.
+- **Page saved**: $1.80 per 1,000 ($0.0018 each) until 31 March 2027, launch price; $2 per 1,000 from 1 April 2027. One page saved as Markdown; pages that could not be read, duplicates and the extra rows of a page split into chunks are free.
 
 ## Related
 

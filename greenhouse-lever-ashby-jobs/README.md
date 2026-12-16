@@ -2,7 +2,7 @@
 
 Job data is spread over thousands of company career pages on different hiring systems. This tool searches more than 7,500 company career pages on Greenhouse, Lever, Ashby, SmartRecruiters and Personio in one go and returns every job in the same clean format. Search by role, location, remote and date, or read the boards of the companies you choose.
 
-**Store page:** [https://apify.com/pierpaolo_v80/greenhouse-lever-ashby-jobs](https://apify.com/pierpaolo_v80/greenhouse-lever-ashby-jobs) · **Price:** $2 per 1,000 jobs, no start fee
+**Store page:** [https://apify.com/pierpaolo_v80/greenhouse-lever-ashby-jobs](https://apify.com/pierpaolo_v80/greenhouse-lever-ashby-jobs) · **Price:** $1.80 per 1,000 jobs until 31 Mar 2027, no start fee
 
 ## The input you need
 
@@ -122,7 +122,7 @@ The first 3 rows of a real run, with long values shortened. Input of that run:
 
 Pay per event, no start fee. Prices from the Store page:
 
-- **Job**: $2 per 1,000 ($0.002 each). One job posting returned.
+- **Job**: $1.80 per 1,000 ($0.0018 each) until 31 March 2027, launch price; $2 per 1,000 from 1 April 2027. One job posting returned.
 
 ## Related
 

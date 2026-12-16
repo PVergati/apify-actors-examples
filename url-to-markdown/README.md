@@ -2,7 +2,7 @@
 
 AI agents and RAG pipelines need clean text from specific pages, not raw HTML. Give a list of web addresses and get one row of Markdown per address, in the order you gave them, without menus, footers, cookie banners and scripts.
 
-**Store page:** [https://apify.com/pierpaolo_v80/url-to-markdown](https://apify.com/pierpaolo_v80/url-to-markdown) · **Price:** $1 per 1,000 pages, no start fee
+**Store page:** [https://apify.com/pierpaolo_v80/url-to-markdown](https://apify.com/pierpaolo_v80/url-to-markdown) · **Price:** $0.80 per 1,000 pages until 31 Mar 2027, no start fee
 
 ## The input you need
 
@@ -136,7 +136,7 @@ The first 3 rows of a real run, with long values shortened. Input of that run:
 
 Pay per event, no start fee. Prices from the Store page:
 
-- **Page converted**: $1 per 1,000 ($0.001 each). One page returned as Markdown; pages that could not be read and the extra rows of a page split into chunks are free.
+- **Page converted**: $0.80 per 1,000 ($0.0008 each) until 31 March 2027, launch price; $1 per 1,000 from 1 April 2027. One page returned as Markdown; pages that could not be read and the extra rows of a page split into chunks are free.
 
 ## Related
 

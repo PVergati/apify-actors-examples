@@ -31,8 +31,8 @@ python run.py
 
 | Tool | What you get | Price | Links |
 |---|---|---|---|
-| **Website to Markdown Crawler** | A whole website or docs section as clean Markdown for RAG and chatbots. | $2 per 1,000 pages | [examples](./website-to-markdown/) · [Store](https://apify.com/pierpaolo_v80/website-to-markdown) |
-| **URL to Markdown** | Clean Markdown for every URL in your list, for AI agents and RAG. | $1 per 1,000 pages | [examples](./url-to-markdown/) · [Store](https://apify.com/pierpaolo_v80/url-to-markdown) |
+| **Website to Markdown Crawler** | A whole website or docs section as clean Markdown for RAG and chatbots. | $1.80 per 1,000 pages until 31 Mar 2027 | [examples](./website-to-markdown/) · [Store](https://apify.com/pierpaolo_v80/website-to-markdown) |
+| **URL to Markdown** | Clean Markdown for every URL in your list, for AI agents and RAG. | $0.80 per 1,000 pages until 31 Mar 2027 | [examples](./url-to-markdown/) · [Store](https://apify.com/pierpaolo_v80/url-to-markdown) |
 | **PDF to Markdown** | PDF links in, clean Markdown and text out, with OCR for scans. | $4 per 1,000 PDFs | [examples](./pdf-to-markdown/) · [Store](https://apify.com/pierpaolo_v80/pdf-to-markdown) |
 
 <a id="jobs"></a>
@@ -40,7 +40,7 @@ python run.py
 
 | Tool | What you get | Price | Links |
 |---|---|---|---|
-| **Jobs API: Greenhouse, Lever, Ashby, SmartRecruiters, Personio** | One keyword search across 7,500+ company career pages on five hiring systems. | $2 per 1,000 jobs | [examples](./greenhouse-lever-ashby-jobs/) · [Store](https://apify.com/pierpaolo_v80/greenhouse-lever-ashby-jobs) |
+| **Jobs API: Greenhouse, Lever, Ashby, SmartRecruiters, Personio** | One keyword search across 7,500+ company career pages on five hiring systems. | $1.80 per 1,000 jobs until 31 Mar 2027 | [examples](./greenhouse-lever-ashby-jobs/) · [Store](https://apify.com/pierpaolo_v80/greenhouse-lever-ashby-jobs) |
 | **Greenhouse Jobs Scraper** | Every open job of the companies you name on Greenhouse, only the new ones on a schedule. | $2 per 1,000 jobs | [examples](./greenhouse-jobs-search/) · [Store](https://apify.com/pierpaolo_v80/greenhouse-jobs-search) |
 | **Ashby Jobs Scraper** | Every open job of the companies you name on Ashby, with salary as numbers. | $2 per 1,000 jobs | [examples](./ashby-jobs-search/) · [Store](https://apify.com/pierpaolo_v80/ashby-jobs-search) |
 | **SmartRecruiters Jobs Scraper** | Every open job of the companies you name on SmartRecruiters, new ones only on a schedule. | $2 per 1,000 jobs | [examples](./smartrecruiters-jobs-search/) · [Store](https://apify.com/pierpaolo_v80/smartrecruiters-jobs-search) |
